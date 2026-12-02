@@ -1,0 +1,32 @@
+{
+ "app": "Aegisto Zero",
+ "edition": "zashchitnik",
+ "version": "4.19.0",
+ "date": "2026-12-02",
+ "notes": [
+  "Программа сама обновляется: проверяет новые версии и ставит их после вашего «Да»",
+  "Каждый скачанный файл сверяется по SHA-256, подменённый не ставится"
+ ],
+ "files": [
+  {
+   "name": "install.ps1",
+   "sha256": "9C7080B0451690176FF63AC16F6A88717893AB9E4167F628E877DF994ADEEC75",
+   "size": 9200
+  },
+  {
+   "name": "uninstall.ps1",
+   "sha256": "3C44F7575C7E2F40003CC652F082360380B6D5D10490FA592EB60F6BB75F8FFE",
+   "size": 5427
+  },
+  {
+   "name": "Aegisto.ps1",
+   "sha256": "3D0EEBEE205EF0628C239A2B656E5FB67DE4C9AFD85448B8235CDCB0433FD30D",
+   "size": 2482119
+  },
+  {
+   "name": "icon.ico",
+   "sha256": "29FD21801DEB265125EEEF072FD958FC6B567E5EA4AD486FAEF38D48FD57FB49",
+   "size": 134929
+  }
+ ]
+}
