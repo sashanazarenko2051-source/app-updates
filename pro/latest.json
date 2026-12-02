@@ -1,0 +1,32 @@
+{
+ "app": "Reanimator Pro",
+ "edition": "reanimator",
+ "version": "4.19.0",
+ "date": "2026-12-02",
+ "notes": [
+  "Программа сама обновляется: проверяет новые версии и ставит их после вашего «Да»",
+  "Каждый скачанный файл сверяется по SHA-256, подменённый не ставится"
+ ],
+ "files": [
+  {
+   "name": "install.ps1",
+   "sha256": "442901E1E662CE7ECF2324B9141FF7B38111CB32DF25450400716D49EB495648",
+   "size": 10756
+  },
+  {
+   "name": "uninstall.ps1",
+   "sha256": "E0FF65CAD89B7ED6382C27C94A222B40896A2C4F24AFE74EE7A8EAF004BA5266",
+   "size": 5683
+  },
+  {
+   "name": "Reanimator.ps1",
+   "sha256": "44F6C12C4AA4295027FB57617F32A9CDFFF5B2CAC88B11CC0B6BCDE4F7865449",
+   "size": 2485310
+  },
+  {
+   "name": "icon.ico",
+   "sha256": "31A67654E43B4D3ABF57C9B4363A1634FA9982F63A7D5A14E20C60E61E5CCA3F",
+   "size": 82774
+  }
+ ]
+}
